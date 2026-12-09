@@ -7,7 +7,7 @@ def additionner(a, b):
 ma_somme = additionner(5, 3)
 print(ma_somme)  # Affiche 8
 
-# Ou directement
+# Ou direct ement
 print(additionner(10, 7))  # Affiche 17
 
 
