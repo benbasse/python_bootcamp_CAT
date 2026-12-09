@@ -23,3 +23,8 @@ class Personne:
 # instanciation
 moi = Personne("Alice", 30)
 moi.se_presenter()  # Affiche "Bonjour, je m'appelle Alice et j'ai 30 ans."
+
+# Heritage
+def Etudiant(Personne):
+    
+    def __init__(self, nom, age, adresse, filiere):
