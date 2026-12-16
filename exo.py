@@ -42,13 +42,18 @@ class CompteBancaire:
 
 compte1 = CompteBancaire(10000)
 
+# Fonction qui permet de faire un depot
+valeur = int(input("Entrer une valeur : "))
+compte1.deposer(valeur) 
+compte1.retirer(valeur)
+compte1.afficher_solde()
 
 
 # Classe mère
 class Animal:
     def __init__(self, nom, age):
         self.nom = nom
-        self.age = age
+        self.age = age       
 
     def manger(self):
         print(f"{self.nom} est en train de manger.")
