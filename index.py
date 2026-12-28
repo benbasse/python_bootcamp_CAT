@@ -11,7 +11,7 @@ print(c)
 
 # on fait la verification de a 
 if a == 0:
-    print("la fonction n'est pas une solution de second degre"              
+    print("la fonction n'est pas une solution de second degre")              
 else:
     # on calcule delta
     delta = ( b ** 2 ) - (4 * a *c)
